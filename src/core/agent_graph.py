@@ -13,9 +13,9 @@ from langchain_openai import AzureChatOpenAI
 from langchain_groq import ChatGroq
 
 # Deterministic tools & Hybrid RAG
-from database import check_store_inventory, calculate_emi_options
-from valuation_engine import evaluate_trade_in
-from rag_engine import HybridPolicyRetriever
+from src.tools.database import check_store_inventory, calculate_emi_options
+from src.tools.valuation_engine import evaluate_trade_in
+from src.tools.rag_engine import HybridPolicyRetriever
 
 load_dotenv()
 

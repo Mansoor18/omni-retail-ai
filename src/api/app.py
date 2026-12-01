@@ -8,8 +8,8 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from database import init_db, get_connection
-from agent_graph import retail_agent_graph
+from src.tools.database import init_db, get_connection
+from src.core.agent_graph import retail_agent_graph
 
 app = FastAPI(
     title="OmniRetail AI — Multi-Agent Operations API",

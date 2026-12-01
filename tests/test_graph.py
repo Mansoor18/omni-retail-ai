@@ -1,5 +1,5 @@
 # test_graph.py
-from agent_graph import retail_agent_graph
+from src.core.agent_graph import retail_agent_graph
 
 def run_test(query: str):
     print("\n" + "=" * 70)

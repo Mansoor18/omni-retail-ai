@@ -5,8 +5,8 @@ import time
 import pandas as pd
 import streamlit as st
 
-from database import init_db, get_connection
-from agent_graph import retail_agent_graph
+from src.tools.database import init_db, get_connection
+from src.core.agent_graph import retail_agent_graph
 
 st.set_page_config(
     page_title="OmniRetail AI — Operations & Agent Console",

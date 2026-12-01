@@ -1,7 +1,7 @@
 # evaluate_rag.py
 import time
-from rag_engine import HybridPolicyRetriever
-from agent_graph import retail_agent_graph
+from src.tools.rag_engine import HybridPolicyRetriever
+from src.core.agent_graph import retail_agent_graph
 
 GOLDEN_DATASET = [
     {
