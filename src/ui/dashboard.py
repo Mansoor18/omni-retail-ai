@@ -4,6 +4,9 @@ import sqlite3
 import time
 import pandas as pd
 import streamlit as st
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from src.tools.database import init_db, get_connection
 from src.core.agent_graph import retail_agent_graph
